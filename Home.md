@@ -1,21 +1,27 @@
 ## Examples ##
 
 **[display-posts tag="advanced" posts_per_page="20"]**
-This will list the 20 most recent posts with the tag *Advanced*.
+
+This will list the 20 most recent posts with the tag 'Advanced'.
 
 **[display-posts tag="advanced" image_size="thumbnail"]**
+
 This will list the 10 most recent posts tagged 'Advanced' and display a post image using the 'Thumbnail' size. 
 
 **[display-posts category="must-read" posts_per_page="-1" include_date="true" order="ASC" orderby="title"]**
+
 This will list every post in the Must Read category, in alphabetical order, with the date appended to the end.
 
 **[display-posts taxonomy="color" tax_term="blue" include_excerpt="true"]**
+
 This will display the title and excerpt of the 10 most recent posts marked "blue" in the custom taxonomy "color".
 
 **[display-posts wrapper="ol"]**
+
 This will display posts as an ordered list. Options are ul for unordered lists (default), ol for ordered lists, or div for divs.
 
-[display-posts id="14,3"]
+**[display-posts id="14,3"]**
+
 This will display only the posts with an ID of 14 and 3.
 
 ## Arguments ##
