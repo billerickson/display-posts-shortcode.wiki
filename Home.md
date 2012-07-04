@@ -41,16 +41,12 @@ The image_size can be set to thumbnail, medium, large (all controlled from Setti
 
 = Further Customizaion =
 
-`display_posts_shortcode_args`
-For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
+* **display_posts_shortcode_args** - For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
 Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/
 
-`display_posts_shortcode_output`
-For customizing the output of individual posts.
+* **display_posts_shortcode_output** - For customizing the output of individual posts.
 Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/
 
-`display_posts_shortcode_wrapper_open` 
-`display_posts_shortcode_wrapper_close`
-For customizing the outer markup of the whole listing. By default it is a `ul` but
-can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter.
-Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
+* **display_posts_shortcode_wrapper_open** and **display_posts_shortcode_wrapper_close** -  For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
+
+More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
