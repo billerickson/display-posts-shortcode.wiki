@@ -38,69 +38,69 @@ Default: empty<br />
 Example: [display-posts category="fishing,hiking"]
 
 **date_format**
-Specify the date format used when include_date is true. See [Formatting Date and Time](http://codex.wordpress.org/Formatting_Date_and_Time) on the Codex for more information.
-Default: '(n/j/Y)'
+Specify the date format used when include_date is true. See [Formatting Date and Time](http://codex.wordpress.org/Formatting_Date_and_Time) on the Codex for more information.<br />
+Default: '(n/j/Y)'<br />
 Example: [display-posts include_date="true" date_format="F j, Y"]
 
 **id**
-Specify a specific post ID (or multiple post IDs) to display.
-Default: empty
+Specify a specific post ID (or multiple post IDs) to display.<br />
+Default: empty<br />
 Example: [display-posts id="9, 10"]
 
 **image_size**
-Specify an image size for displaying the featured image, if the post has one. The image_size can be set to thumbnail, medium, large (all controlled from Settings > Reading), or a [custom image size](http://codex.wordpress.org/Function_Reference/add_image_size).
-Default: empty
+Specify an image size for displaying the featured image, if the post has one. The image_size can be set to thumbnail, medium, large (all controlled from Settings > Reading), or a [custom image size](http://codex.wordpress.org/Function_Reference/add_image_size).<br />
+Default: empty<br />
 Example: [display-posts image_size="thumbnail"]
 
 
 **include_date**
-Include the post's date after the post title. The default format is (7/30/12), but this can be customized using the 'date_format' parameter.
-Default: empty
+Include the post's date after the post title. The default format is (7/30/12), but this can be customized using the 'date_format' parameter.<br />
+Default: empty<br />
 Example [display-posts include_date="true"]
 
 **include_excerpt**
-Include the post's excerpt after the title (and date if provided).
-Default: empty
+Include the post's excerpt after the title (and date if provided).<br />
+Default: empty<br />
 Example: [display-posts include_excerpt="true"]
 
 **order**
-Specify whether posts are ordered in descending order (DESC) or ascending order (ASC).
-Default: DESC
+Specify whether posts are ordered in descending order (DESC) or ascending order (ASC).<br />
+Default: DESC<br />
 Example: [display-posts order="ASC"]
 
 **orderby**
-Specify what the posts are ordered by. See the available parameters [here](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters).
-Default: date
+Specify what the posts are ordered by. See the available parameters [here](http://codex.wordpress.org/Class_Reference/WP_Query#Order_.26_Orderby_Parameters).<br />
+Default: date<br />
 Example: [display-posts orderby="title"]
 
 **post_parent**
-Display the pages that are a child of a certain page. You can either specify an ID or 'current', which displays the children of the current page.
-Default: empty
+Display the pages that are a child of a certain page. You can either specify an ID or 'current', which displays the children of the current page.<br />
+Default: empty<br />
 Example: [display-posts post_type="page" post_parent="8"]
 
 **post_type**
-Specify which post type to use. You can use a default one (post or page), or a custom post type you've created.
-Default: post
+Specify which post type to use. You can use a default one (post or page), or a custom post type you've created.<br />
+Default: post<br />
 Example: [display-posts post_type="event"]
 
 **posts_per_page**
-How many posts to display.
-Default: 10
+How many posts to display.<br />
+Default: 10<br />
 Example: [display-posts posts_per_page="5"]
 
 **tag**
-Display posts from a specific tag, or tags
-Default: empty
+Display posts from a specific tag, or tags<br />
+Default: empty<br />
 Example: [display-posts tag="tag1, tag2"]
 
 **taxonomy, tax_term, and tax_operator**
-Use these parameters to do [advanced taxonomy queries](http://codex.wordpress.org/Class_Reference/WP_Query#Taxonomy_Parameters). Use 'taxonomy' for the taxonomy you'd like to query, 'tax_term' for the term slug (or terms) you'd like to include, and 'operator' to change how the query uses those terms (most likely this field will not be needed).
-Default: 'taxonomy' = empty , 'tax_term' = empty , 'tax_operator' = 'IN'
+Use these parameters to do [advanced taxonomy queries](http://codex.wordpress.org/Class_Reference/WP_Query#Taxonomy_Parameters). Use 'taxonomy' for the taxonomy you'd like to query, 'tax_term' for the term slug (or terms) you'd like to include, and 'operator' to change how the query uses those terms (most likely this field will not be needed).<br />
+Default: 'taxonomy' = empty , 'tax_term' = empty , 'tax_operator' = 'IN'<br />
 Example: [display-posts taxonomy="color" tax_term="blue, green"]
 
 **wrapper**
-What type of HTML should be used to display the listings. It can be an unordered list (ul), ordered list (ol), or divs (div) which you can then style yourself.
-Default: ul
+What type of HTML should be used to display the listings. It can be an unordered list (ul), ordered list (ol), or divs (div) which you can then style yourself.<br />
+Default: ul<br />
 Example: [display-posts wrapper="ol"]
 
 
