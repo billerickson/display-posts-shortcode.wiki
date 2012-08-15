@@ -33,8 +33,8 @@ This will display only the posts with an ID of 14 and 3.
 ## Arguments ##
 
 **category**
-Specify the category slug (or comma separated list of category slugs)
-Default: empty
+Specify the category slug (or comma separated list of category slugs)<br />
+Default: empty<br />
 Example: [display-posts category="fishing,hiking"]
 
 **date_format**
