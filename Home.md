@@ -4,6 +4,10 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 
 See the [WordPress Codex](http://codex.wordpress.org/) for information on using the arguments.
 
+## WordPress.com Users ##
+
+This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
+
 ## Examples ##
 
 **[display-posts tag="advanced" posts_per_page="20"]**
