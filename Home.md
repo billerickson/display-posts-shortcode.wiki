@@ -36,6 +36,11 @@ This will display only the posts with an ID of 14 and 3.
 
 ## Arguments ##
 
+**author**<br />
+Specify the post author<br />
+Default: empty<br />
+Example: [display-posts author="bill"]
+
 **category**<br />
 Specify the category slug (or comma separated list of category slugs)<br />
 Default: empty<br />
@@ -67,6 +72,11 @@ Include the post's excerpt after the title (and date if provided).<br />
 Default: empty<br />
 Example: [display-posts include_excerpt="true"]
 
+**offset**<br />
+The number of posts to pass over<br />
+Default: 0<br />
+Example: [display-posts offset="3"]
+
 **order**<br />
 Specify whether posts are ordered in descending order (DESC) or ascending order (ASC).<br />
 Default: DESC<br />
@@ -81,6 +91,11 @@ Example: [display-posts orderby="title"]
 Display the pages that are a child of a certain page. You can either specify an ID or 'current', which displays the children of the current page.<br />
 Default: empty<br />
 Example: [display-posts post_type="page" post_parent="8"]
+
+**post_status**<br />
+Show posts associated with a certain <a href="http://codex.wordpress.org/Class_Reference/WP_Query#Status_Parameters">post status</a><br />
+Default: publish<br />
+Example: [display-posts post_status="publish, future"]
 
 **post_type**<br />
 Specify which post type to use. You can use a default one (post or page), or a custom post type you've created.<br />
