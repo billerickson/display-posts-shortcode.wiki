@@ -126,7 +126,7 @@ Example: [display-posts wrapper="ol"]
 
 While most people will only ever need a single taxonomy query, this plugin supports an infinite number of taxonomy queries. Let's say you wanted to get all posts in category "featured" and also tagged "homepage". We'll use a shortcode that looks like this:
 
-[display-posts taxonomy="category" tax_term="featured" taxonomy_2="post_tag" tax_2_term="homepage"]
+**[display-posts taxonomy="category" tax_term="featured" taxonomy_2="post_tag" tax_2_term="homepage"]**
 
 You can string as many of those as you like, just start the count at 2. In the field listing below, replace (count) with an actual number.
 
