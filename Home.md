@@ -145,7 +145,7 @@ How to query the terms (IN, NOT IN, or AND)<br />
 Default: IN
 
 **tax_relation**<br />
-Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR
+Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR<br />
 Default: AND
 
 ## Further Customizaion ##
