@@ -122,7 +122,31 @@ What type of HTML should be used to display the listings. It can be an unordered
 Default: ul<br />
 Example: [display-posts wrapper="ol"]
 
+## Multiple Taxonomy Queries ##
 
+While most people will only ever need a single taxonomy query, this plugin supports an infinite number of taxonomy queries. Let's say you wanted to get all posts in category "featured" and also tagged "homepage". We'll use a shortcode that looks like this:
+
+[display-posts taxonomy="category" tax_term="featured" taxonomy_2="post_tag" tax_2_term="homepage"]
+
+You can string as many of those as you like, just start the count at 2. In the field listing below, replace (count) with an actual number.
+
+Here's the available fields:
+
+**taxonomy_(count)**<br />
+Which taxonomy to query<br />
+Default: empty
+
+**tax_(count)_term**<br />
+Which terms to include (if more than one, separate with commas)<br />
+Default: empty
+
+**tax_(count)_operator**<br />
+How to query the terms (IN, NOT IN, or AND)<br />
+Default: IN
+
+**tax_relation**<br />
+Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR
+Default: AND
 
 ## Further Customizaion ##
 
