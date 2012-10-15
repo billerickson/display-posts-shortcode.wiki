@@ -167,4 +167,9 @@ Content to display if no posts are found (default is empty).
 
 For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
 
+**display_posts_shortcode_post_class**
+
+For adding classes to the individual posts (ex: break into columns)
+
+
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
