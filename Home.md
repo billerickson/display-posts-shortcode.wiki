@@ -8,6 +8,27 @@ See the [WordPress Codex](http://codex.wordpress.org/) for information on using 
 
 This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
 
+## Image Alignment ##
+
+A common request is display a list of posts with title, excerpt, and the thumbnail aligned to the left. Here's the shortcode you might use:
+
+**[display-posts include_excerpt="true" image_size="thumbnail" wrapper="div"]**
+
+This includes the excerpt, adds an image of the "thumbnail" size (you can customize the image sizes in Settings > Media), and tells it to wrap the list in a div instead of an unordered list so we don't have bullets. 
+
+This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
+
+```
+.display-posts-listing .listing-item {
+	clear: both;
+}
+
+.display-posts-listing img {
+	float: left;
+	margin: 0 10px 10px 0;
+}
+```
+
 ## Examples ##
 
 **[display-posts tag="advanced" posts_per_page="20"]**
@@ -148,26 +169,6 @@ Default: IN
 Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR<br />
 Default: AND
 
-## Image Alignment ##
-
-A common request is display a list of posts with title, excerpt, and the thumbnail aligned to the left. Here's the shortcode you might use:
-
-[display-posts include_excerpt="true" image_size="thumbnail" wrapper="div"]
-
-This includes the excerpt, adds an image of the "thumbnail" size (you can customize the image sizes in Settings > Media), and tells it to wrap the list in a div instead of an unordered list so we don't have bullets. 
-
-This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
-
-```
-.display-posts-listing .listing-item {
-	clear: both;
-}
-
-.display-posts-listing img {
-	float: left;
-	margin: 0 10px 10px 0;
-}
-```
 
 ## Further Customizaion ##
 
