@@ -158,7 +158,7 @@ This includes the excerpt, adds an image of the "thumbnail" size (you can custom
 
 This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
 
-`
+```
 .display-posts-listing .listing-item {
 	clear: both;
 }
@@ -167,7 +167,7 @@ This plugin does not include any styling of the listings so that you can make th
 	float: left;
 	margin: 0 10px 10px 0;
 }
-`
+```
 
 ## Further Customizaion ##
 
