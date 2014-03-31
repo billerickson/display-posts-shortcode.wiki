@@ -138,6 +138,12 @@ Use these parameters to do [advanced taxonomy queries](http://codex.wordpress.or
 Default: 'taxonomy' = empty , 'tax_term' = empty , 'tax_operator' = 'IN'<br />
 Example: [display-posts taxonomy="color" tax_term="blue, green"]
 
+**title**<br />
+Give the div a title heading<br />
+Default: empty<br />
+Example: [display-posts title="Recent Posts"]
+Result: `<h2 class="display-posts-title">Recent Posts</h2>` inside the wrapper div. The heading tag is filterable via `display_posts_shortcode_title_tag`
+
 **wrapper**<br />
 What type of HTML should be used to display the listings. It can be an unordered list (ul), ordered list (ol), or divs (div) which you can then style yourself.<br />
 Default: ul<br />
