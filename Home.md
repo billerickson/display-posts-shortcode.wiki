@@ -176,7 +176,7 @@ Describe the relationship between the multiple taxonomy queries (should the resu
 Default: AND
 
 
-## Further Customizaion ##
+## Further Customization ##
 
 **display_posts_shortcode_args** 
 
@@ -199,5 +199,12 @@ For customizing the outer markup of the whole listing. By default it is a `ul` b
 
 For adding classes to the individual posts (ex: break into columns)
 
+**Adding a target="_blank" to the anchor tag in posts**
+
+Add the following code to your theme's functions.php file:
+function be_links_in_new_window( $output ) {
+    return str_replace( '<a ', '<a target="_blank" ', $output );
+}
+add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
