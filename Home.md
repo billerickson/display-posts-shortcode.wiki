@@ -178,6 +178,10 @@ Default: AND
 
 ## Further Customization ##
 
+**shortcode_atts_display-posts**
+
+Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes.
+
 **display_posts_shortcode_args** 
 
 For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
