@@ -129,7 +129,7 @@ Default: 10<br />
 Example: [display-posts posts_per_page="5"]
 
 **tag**<br />
-Display posts from a specific tag, or tags<br />
+Display posts from a specific tag, or tags. You must use the tag slug(ex: example-tag), not the tag's name (ex: Example Tag).<br />
 Default: empty<br />
 Example: [display-posts tag="tag1, tag2"]
 
