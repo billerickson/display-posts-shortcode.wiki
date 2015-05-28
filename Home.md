@@ -149,6 +149,11 @@ What type of HTML should be used to display the listings. It can be an unordered
 Default: ul<br />
 Example: [display-posts wrapper="ol"]
 
+**wrapper_class**<br />
+Class applied to the wrapper tag for custom css formatting on an instance basis.
+Default: empty<br />
+Example: [display-posts wrapper="div" wrapper_class="my-grid-layout"]
+
 ## Multiple Taxonomy Queries ##
 
 While most people will only ever need a single taxonomy query, this plugin supports an infinite number of taxonomy queries. Let's say you wanted to get all posts in category "featured" and also tagged "homepage". We'll use a shortcode that looks like this:
