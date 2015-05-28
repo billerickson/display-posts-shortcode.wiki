@@ -150,7 +150,7 @@ Default: ul<br />
 Example: [display-posts wrapper="ol"]
 
 **wrapper_class**<br />
-Class applied to the wrapper tag for custom css formatting on an instance basis.
+Class applied to the wrapper tag for custom css formatting for this instance.<br />
 Default: empty<br />
 Example: [display-posts wrapper="div" wrapper_class="my-grid-layout"]
 
