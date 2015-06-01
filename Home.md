@@ -185,7 +185,7 @@ Default: AND
 
 **shortcode_atts_display-posts**
 
-Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes.
+Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes. Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/
 
 **display_posts_shortcode_args** 
 
