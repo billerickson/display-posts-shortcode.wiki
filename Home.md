@@ -196,7 +196,7 @@ Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/
 
 For customizing the output of individual posts. Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/
 
-**display_posts_shortcode_no_results**
+**no_posts_message**
 
 Content to display if no posts are found (default is empty).
 
