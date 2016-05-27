@@ -18,7 +18,7 @@ This includes the excerpt, adds an image of the "thumbnail" size (you can custom
 
 This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
 
-```
+```css
 .display-posts-listing .listing-item {
 	clear: both;
 }
@@ -211,10 +211,12 @@ For adding classes to the individual posts (ex: break into columns)
 **Adding a target="_blank" to the anchor tag in posts**
 
 Add the following code to your theme's functions.php file:
+```php
 function be_links_in_new_window( $output ) {
     return str_replace( '<a ', '<a target="_blank" ', $output );
 }
 add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
+```
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
 
