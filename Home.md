@@ -53,7 +53,7 @@ This will display only the posts with an ID of 14 and 3.
 ### Available Parameters
 
 * [View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
-* [WordPress Reference for WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query#Parameters) - more information on how to use each of these parameters. 
+* [WordPress Reference for WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query#Parameters) - how to use each of these parameters. 
 
 ***
 
