@@ -57,7 +57,7 @@ This will display only the posts with an ID of 14 and 3.
 
 ## Arguments ##
 
-[View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md)
+[View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 
 ## Multiple Taxonomy Queries ##
 
