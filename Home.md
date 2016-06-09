@@ -56,7 +56,8 @@ This will display only the posts with an ID of 14 and 3.
 
 These are plugins that add additional capabilities to Display Posts Shortcode
 
-* [Co-Authors Plus Addon](https://github.com/billerickson/dps-coauthor-addon)
+* [Co-Authors Plus Addon](https://github.com/billerickson/dps-coauthor-addon) - multiple authors on posts
+* [Columns Extension](https://github.com/billerickson/dps-columns-extension) - display posts in columns
 
 ***
 
