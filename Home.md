@@ -86,10 +86,11 @@ Filter the HTML markup for the author if `[display-posts include_author="true"]`
 For customizing the list of categories if `[display-posts category_display="true"]`
 
 **display_posts_shortcode_post_class**  
+Example: https://github.com/billerickson/dps-columns-extension/blob/master/dps-columns-extension.php  
 For adding classes to the individual posts (ex: break into columns)
 
 **display_posts_shortcode_output**  
-Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/  
+Example: http://www.billerickson.net/code/add-time-to-display-posts-shortcode/
 For customizing the output of individual posts. 
 
 **display_posts_shortcode_wrapper_open** and  **display_posts_shortcode_wrapper_close**  
