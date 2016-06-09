@@ -14,6 +14,8 @@ See the [WordPress Codex](http://codex.wordpress.org/) for information on using 
 * [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
 * [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
 
+***
+
 
 ### WordPress.com Users
 
