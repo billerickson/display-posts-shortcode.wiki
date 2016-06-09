@@ -6,7 +6,7 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
 * [Examples](https://github.com/billerickson/display-posts-shortcode/wiki#examples)
 * [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
-* [Addon Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#addon-plugins)
+* [Extension Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins)
 * [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)* [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
 * [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
 * [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
@@ -57,7 +57,7 @@ This will display only the posts with an ID of 14 and 3.
 
 ***
 
-### Addon Plugins
+### Extension Plugins
 
 These are plugins that add additional capabilities to Display Posts Shortcode
 
@@ -66,6 +66,10 @@ These are plugins that add additional capabilities to Display Posts Shortcode
 ***
 
 ### Customization with Filters
+
+Filters allow you to place code in your theme or a plugin that modifies how Display Posts Shortcode works. If this is for a single website, I recommend you put it in a [Core Functionality plugin](http://www.billerickson.net/core-functionality-plugin/). 
+
+If it can be generalized and useful to others, I recommend you write it as an extension plugin and [submit it for review](. [See current extension plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins).
 
 **shortcode_atts_display-posts**  
 Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/  
