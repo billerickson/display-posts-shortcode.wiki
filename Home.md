@@ -67,40 +67,29 @@ These are plugins that add additional capabilities to Display Posts Shortcode
 
 ### Customization with Filters
 
-**shortcode_atts_display-posts**
+**shortcode_atts_display-posts**  
+Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/  
+Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes. 
 
-Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes. Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/
-
-**display_posts_shortcode_args** 
-
+**display_posts_shortcode_args**  
+Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/  
 For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
-Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/
 
-**display_posts_shortcode_output** 
 
-For customizing the output of individual posts. Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/
+**display_posts_shortcode_output**  
+Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/  
+For customizing the output of individual posts. 
 
-**no_posts_message**
-
+**no_posts_message**  
 Content to display if no posts are found (default is empty).
 
 **display_posts_shortcode_wrapper_open** and  **display_posts_shortcode_wrapper_close**  
+Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/  
+For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. 
 
-For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
-
-**display_posts_shortcode_post_class**
-
+**display_posts_shortcode_post_class**  
 For adding classes to the individual posts (ex: break into columns)
 
-**Adding a target="_blank" to the anchor tag in posts**
-
-Add the following code to your theme's functions.php file:
-```php
-function be_links_in_new_window( $output ) {
-    return str_replace( '<a ', '<a target="_blank" ', $output );
-}
-add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
-```
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
 
