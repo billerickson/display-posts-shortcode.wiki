@@ -4,32 +4,22 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 
 See the [WordPress Codex](http://codex.wordpress.org/) for information on using the arguments.
 
-## WordPress.com Users ##
+## Table of Contents ##
+* [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
+* [Examples](https://github.com/billerickson/display-posts-shortcode/wiki#examples)
+* [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
+* [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
+* [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
+* [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
+* [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
+* [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
+
+
+### WordPress.com Users
 
 This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
 
-## Image Alignment ##
-
-A common request is display a list of posts with title, excerpt, and the thumbnail aligned to the left. Here's the shortcode you might use:
-
-**[display-posts include_excerpt="true" image_size="thumbnail" wrapper="div"]**
-
-This includes the excerpt, adds an image of the "thumbnail" size (you can customize the image sizes in Settings > Media), and tells it to wrap the list in a div instead of an unordered list so we don't have bullets. 
-
-This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
-
-```css
-.display-posts-listing .listing-item {
-	clear: both;
-}
-
-.display-posts-listing img {
-	float: left;
-	margin: 0 10px 10px 0;
-}
-```
-
-## Examples ##
+### Examples
 
 **[display-posts tag="advanced" posts_per_page="20"]**
 
@@ -55,11 +45,83 @@ This will display posts as an ordered list. Options are ul for unordered lists (
 
 This will display only the posts with an ID of 14 and 3.
 
-## Arguments ##
+### Available Parameters
 
 [View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 
-## Multiple Taxonomy Queries ##
+
+### Image Alignment
+
+A common request is display a list of posts with title, excerpt, and the thumbnail aligned to the left. Here's the shortcode you might use:
+
+**[display-posts include_excerpt="true" image_size="thumbnail" wrapper="div"]**
+
+This includes the excerpt, adds an image of the "thumbnail" size (you can customize the image sizes in Settings > Media), and tells it to wrap the list in a div instead of an unordered list so we don't have bullets. 
+
+This plugin does not include any styling of the listings so that you can make them look however you want. In order to get the image floating to the left, add this to your theme's style.css:
+
+```css
+.display-posts-listing .listing-item {
+	clear: both;
+}
+
+.display-posts-listing img {
+	float: left;
+	margin: 0 10px 10px 0;
+}
+```
+
+### Date Queries
+
+There are 8 parameters for managing date queries:
+
+* `date`
+— Serves as a shortcut to setting the 'year', 'month', and 'day' arguments for a given date query struct on the second-level. It accepts either a strictly-formatted 'YYYY-MM-DD' date string or a relative-formatted date string, such as 'Sunday, September 7'. The relative-formatted string is intended as a fallback for the easier-to-sanitize 'YYYY-MM-DD' formatted string and could prove fickle when supplied with too little information.
+
+* `date_column`
+— The first of two top-level arguments, this serves as the "global" column to query for all date queries in the date query arrays on the second-level. This defaults to 'post_date'.
+
+* `date_compare`
+— The second of two top-level arguments, this serves as the "global" comparison operator for all date queries in the date query arrays on the second-level. This defaults to '='.
+
+* `date_query_before`
+— Sets the 'before' argument for a date query on the second level. It accepts either a strictly-formatted date, 'YYYY-MM-DD', or as a fallback, a relative-formatted date string (using the same logic as the `date` attribute).
+
+* `date_query_after`
+— Sets the 'after' argument for a date query on the second level. Like the `date_query_before` attribute, It accepts either a a strictly-formatted date, 'YYYY-MM-DD', or as a fallback, a relative-formatted date string (using the same logic as the `date` attribute.
+
+* `date_query_column`
+— Sets the column to query by for the second-level date query. If not set, falls back to the value of `date_column`.
+
+* `date_query_compare`
+— Sets the comparison operator for the second-level date query. If not set, falls back to the value of `date_compare`.
+
+* `time`
+— Serves as a shortcut to populating the 'hour', 'minute', and 'second' arguments in the second-level date query. It accepts only a strictly-formatted string in the format of 'HH:MM:SS' or 'HH:MM'. This does NOT have a string falback.
+
+Here are some sample shortcodes:
+**Query for posts published on a specific date**:
+```
+[display-posts date="2014-09-07"]
+[display-posts date="Sunday, September 9, 2014"]
+```
+**Query for posts published after January 1, 2013**:
+```
+[display-posts date_query_after="2013-01-01"]
+[display-posts date_query_after="January 1, 2013"]
+```
+**Query for posts published BEFORE today**:
+```
+[display-posts date_query_before="Today"]
+```
+**Query for posts modified yesterday**:
+```
+[display-posts date="Yesterday" date_query_column="post_modified"]
+```
+
+More information in the [Date Query pull request](https://github.com/billerickson/display-posts-shortcode/pull/77)
+
+### Multiple Taxonomy Queries
 
 While most people will only ever need a single taxonomy query, this plugin supports an infinite number of taxonomy queries. Let's say you wanted to get all posts in category "featured" and also tagged "homepage". We'll use a shortcode that looks like this:
 
@@ -85,8 +147,11 @@ Default: IN
 Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR<br />
 Default: AND
 
+### Pagination
 
-## Further Customization ##
+A common question I receive is how to load the next page of results, or paginate the query. This plugin does not support pagination, nor will it in the future. If you need pagination in your query, you should not be using a shortcode. Use the WordPress core templates like the category archive or tag archive. Or if you must, build a custom page template that overrides the main WordPress query: http://www.billerickson.net/code/pagination-in-a-custom-query/
+
+### Customization with Filters
 
 **shortcode_atts_display-posts**
 
@@ -124,7 +189,3 @@ add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
 ```
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
-
-## Pagination ##
-
-A common question I receive is how to load the next page of results, or paginate the query. This plugin does not support pagination, nor will it in the future. If you need pagination in your query, you should not be using a shortcode. Use the WordPress core templates like the category archive or tag archive. Or if you must, build a custom page template that overrides the main WordPress query: http://www.billerickson.net/code/pagination-in-a-custom-query/
