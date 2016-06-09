@@ -3,7 +3,6 @@ The _Display Posts Shortcode_ was written to allow users to easily display listi
 Add the shortcode in a post or page, and use the arguments to query based on tag, category, post type, and many other possibilities (see the Arguments). I've also added some extra options to display something more than just the title: include_date, include_excerpt, and image_size.
 
 ## Table of Contents ##
-* [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
 * [Examples](https://github.com/billerickson/display-posts-shortcode/wiki#examples)
 * [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 * [Extension Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins)
@@ -12,14 +11,8 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
 * [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
 * [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
+* [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
 
-
-***
-
-
-### WordPress.com Users
-
-This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
 
 ***
 
@@ -228,3 +221,11 @@ Default: AND
 ### Pagination
 
 A common question I receive is how to load the next page of results, or paginate the query. This plugin does not support pagination, nor will it in the future. If you need pagination in your query, you should not be using a shortcode. Use the WordPress core templates like the category archive or tag archive. Or if you must, build a custom page template that overrides the main WordPress query: http://www.billerickson.net/code/pagination-in-a-custom-query/
+
+***
+
+
+### WordPress.com Users
+
+This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
+
