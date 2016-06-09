@@ -19,6 +19,8 @@ See the [WordPress Codex](http://codex.wordpress.org/) for information on using 
 
 This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
 
+***
+
 ### Examples
 
 **[display-posts tag="advanced" posts_per_page="20"]**
@@ -45,10 +47,13 @@ This will display posts as an ordered list. Options are ul for unordered lists (
 
 This will display only the posts with an ID of 14 and 3.
 
+***
+
 ### Available Parameters
 
 [View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 
+***
 
 ### Image Alignment
 
@@ -70,6 +75,8 @@ This plugin does not include any styling of the listings so that you can make th
 	margin: 0 10px 10px 0;
 }
 ```
+
+***
 
 ### Date Queries
 
@@ -121,6 +128,8 @@ Here are some sample shortcodes:
 
 More information in the [Date Query pull request](https://github.com/billerickson/display-posts-shortcode/pull/77)
 
+***
+
 ### Multiple Taxonomy Queries
 
 While most people will only ever need a single taxonomy query, this plugin supports an infinite number of taxonomy queries. Let's say you wanted to get all posts in category "featured" and also tagged "homepage". We'll use a shortcode that looks like this:
@@ -147,9 +156,13 @@ Default: IN
 Describe the relationship between the multiple taxonomy queries (should the results match all the queries or just one of them). Available options: AND and OR<br />
 Default: AND
 
+***
+
 ### Pagination
 
 A common question I receive is how to load the next page of results, or paginate the query. This plugin does not support pagination, nor will it in the future. If you need pagination in your query, you should not be using a shortcode. Use the WordPress core templates like the category archive or tag archive. Or if you must, build a custom page template that overrides the main WordPress query: http://www.billerickson.net/code/pagination-in-a-custom-query/
+
+***
 
 ### Customization with Filters
 
