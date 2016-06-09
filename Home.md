@@ -8,6 +8,7 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [Extension Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins)
 * [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
 * [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
+* [Customizing the Excerpt](https://github.com/billerickson/display-posts-shortcode/wiki#customizing-the-excerpt)
 * [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
 * [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
 * [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
@@ -135,6 +136,22 @@ This plugin does not include any styling of the listings so that you can make th
 	margin: 0 10px 10px 0;
 }
 ```
+
+***
+
+### Customizing the Excerpt
+
+If you use `[display-posts include_excerpt="true"]` it will use the standard excerpt settings as defined by WordPress and your theme. Typically this means 55 word length and [...] at the end if the excerpt was shortened, but your theme can change these.
+
+Display Posts Shortcode lets you customize these without writing any code. If you use any of the following parameters, we'll build a custom excerpt based on your settings.
+
+* `excerpt_length` - Set the length of the excerpt, in words. Default is 55
+* `excerpt_more` - Add some type of "more" text to the end of all excerpts. Default is empty
+* `excerpt_more_link` - Make the "more" text link to your post. Default is false (no link)
+
+Example:
+
+`[display-posts include_excerpt="true" excerpt_length="20" excerpt_more="Read More" excerpt_more_link="true"]`
 
 ***
 
