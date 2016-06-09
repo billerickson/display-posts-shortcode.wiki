@@ -2,8 +2,6 @@ The _Display Posts Shortcode_ was written to allow users to easily display listi
 
 Add the shortcode in a post or page, and use the arguments to query based on tag, category, post type, and many other possibilities (see the Arguments). I've also added some extra options to display something more than just the title: include_date, include_excerpt, and image_size.
 
-See the [WordPress Codex](http://codex.wordpress.org/) for information on using the arguments.
-
 ## Table of Contents ##
 * [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
 * [Examples](https://github.com/billerickson/display-posts-shortcode/wiki#examples)
@@ -54,7 +52,8 @@ This will display only the posts with an ID of 14 and 3.
 
 ### Available Parameters
 
-[View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
+* [View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
+* [WordPress Reference for WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query#Parameters) - more information on how to use each of these parameters. 
 
 ***
 
