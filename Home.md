@@ -70,7 +70,7 @@ These are plugins that add additional capabilities to Display Posts Shortcode
 
 Filters allow you to place code in your theme or a plugin that modifies how Display Posts Shortcode works. If this is for a single website, I recommend you put it in a [Core Functionality plugin](http://www.billerickson.net/core-functionality-plugin/). 
 
-If it can be generalized and useful to others, I recommend you write it as an extension plugin and [submit it for review](. [See current extension plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins).
+If it can be generalized and useful to others, I recommend you write it as an extension plugin and [submit it for review](https://github.com/billerickson/display-posts-shortcode/wiki/Submit-extension-for-review). [See current extension plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins).
 
 **shortcode_atts_display-posts**  
 Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/  
@@ -80,21 +80,43 @@ Change the default arguments of the shortcode. For instance, if you want all sho
 Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/  
 For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
 
+**display_posts_shortcode_no_results**  
+For customizing the message displayed if no posts are found. Default is empty, but can be specified in shortcode: `[display-posts no_posts_message="message goes here"]`
+
+**display_posts_shortcode_author**  
+Example: https://github.com/billerickson/dps-coauthor-addon/blob/master/dps-coauthor-addon.php  
+Filter the HTML markup for the author if `[display-posts include_author="true"]`
+
+**display_posts_shortcode_category_display**  
+For customizing the list of categories if `[display-posts category_display="true"]`
+
+**display_posts_shortcode_post_class**  
+For adding classes to the individual posts (ex: break into columns)
 
 **display_posts_shortcode_output**  
 Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/  
 For customizing the output of individual posts. 
 
-**no_posts_message**  
-Content to display if no posts are found (default is empty).
-
 **display_posts_shortcode_wrapper_open** and  **display_posts_shortcode_wrapper_close**  
 Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/  
 For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. 
 
-**display_posts_shortcode_post_class**  
-For adding classes to the individual posts (ex: break into columns)
+**display_posts_shortcode_title_tag**  
+Modify what heading tag is used for display posts title if `[display-posts title="Recent Posts"]`. Default is h2
 
+**display_posts_shortcode_sanitized_segments**  
+Filter the sanitize segments for the given date or time string, for date queries.
+
+**display_posts_shortcode_inception_override**  
+Example: https://gist.github.com/billerickson/4f64ab609f6a7c82174beaa37a4e7d70  
+When `[display-posts include_content="true"]`, we disable any display posts shortcodes within that content from running to prevent infinite loops. If you are SURE you won't get an infinite loop and want the shortcode to run, use this filter to override it.
+
+#### Core WP filters used 
+
+*the_permalink*  
+*excerpt_length* (unless the excerpt_length or excerpt_more parameters are specified in shortcode)  
+*excerpt_more* (unless the excerpt_length or excerpt_more parameters are specified in shortcode)  
+*the_content*  
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
 
