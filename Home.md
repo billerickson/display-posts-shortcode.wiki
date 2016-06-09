@@ -8,11 +8,12 @@ See the [WordPress Codex](http://codex.wordpress.org/) for information on using 
 * [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
 * [Examples](https://github.com/billerickson/display-posts-shortcode/wiki#examples)
 * [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
-* [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
+* [Addon Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#addon-plugins)
+* [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)* [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
 * [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
 * [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
 * [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
-* [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
+
 
 ***
 
@@ -54,6 +55,55 @@ This will display only the posts with an ID of 14 and 3.
 ### Available Parameters
 
 [View all shortcode parameters here](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
+
+***
+
+### Addon Plugins
+
+These are plugins that add additional capabilities to Display Posts Shortcode
+
+* [Co-Authors Plus Addon](https://github.com/billerickson/dps-coauthor-addon)
+
+***
+
+### Customization with Filters
+
+**shortcode_atts_display-posts**
+
+Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes. Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/
+
+**display_posts_shortcode_args** 
+
+For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
+Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/
+
+**display_posts_shortcode_output** 
+
+For customizing the output of individual posts. Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/
+
+**no_posts_message**
+
+Content to display if no posts are found (default is empty).
+
+**display_posts_shortcode_wrapper_open** and  **display_posts_shortcode_wrapper_close**  
+
+For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
+
+**display_posts_shortcode_post_class**
+
+For adding classes to the individual posts (ex: break into columns)
+
+**Adding a target="_blank" to the anchor tag in posts**
+
+Add the following code to your theme's functions.php file:
+```php
+function be_links_in_new_window( $output ) {
+    return str_replace( '<a ', '<a target="_blank" ', $output );
+}
+add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
+```
+
+More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
 
 ***
 
@@ -163,44 +213,3 @@ Default: AND
 ### Pagination
 
 A common question I receive is how to load the next page of results, or paginate the query. This plugin does not support pagination, nor will it in the future. If you need pagination in your query, you should not be using a shortcode. Use the WordPress core templates like the category archive or tag archive. Or if you must, build a custom page template that overrides the main WordPress query: http://www.billerickson.net/code/pagination-in-a-custom-query/
-
-***
-
-### Customization with Filters
-
-**shortcode_atts_display-posts**
-
-Change the default arguments of the shortcode. For instance, if you want all shortcodes to have include_excerpt="true" and include_author="true", you could use this to set it once and then not have to include those parameters on all shortcodes. Example: http://www.billerickson.net/code/change-default-attributes-in-display-posts-shortcode/
-
-**display_posts_shortcode_args** 
-
-For customizing the $args passed to WP_Query. Useful if a query arg you want isn't already in the shortcode.
-Example: http://www.billerickson.net/code/display-posts-shortcode-exclude-posts/
-
-**display_posts_shortcode_output** 
-
-For customizing the output of individual posts. Example: http://www.billerickson.net/code/display-posts-shortcode-full-content/
-
-**no_posts_message**
-
-Content to display if no posts are found (default is empty).
-
-**display_posts_shortcode_wrapper_open** and  **display_posts_shortcode_wrapper_close**  
-
-For customizing the outer markup of the whole listing. By default it is a `ul` but can be changed to `ol` or `div` using the 'wrapper' attribute, or by using this filter. Example: http://www.billerickson.net/code/display-posts-shortcode-outer-markup/
-
-**display_posts_shortcode_post_class**
-
-For adding classes to the individual posts (ex: break into columns)
-
-**Adding a target="_blank" to the anchor tag in posts**
-
-Add the following code to your theme's functions.php file:
-```php
-function be_links_in_new_window( $output ) {
-    return str_replace( '<a ', '<a target="_blank" ', $output );
-}
-add_filter( 'display_posts_shortcode_output', 'be_links_in_new_window', 20 );
-```
-
-More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
