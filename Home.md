@@ -13,6 +13,7 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [Multiple Taxonomy Queries](https://github.com/billerickson/display-posts-shortcode/wiki#multiple-taxonomy-queries)
 * [Pagination](https://github.com/billerickson/display-posts-shortcode/wiki#pagination)
 * [WordPress.com Users](https://github.com/billerickson/display-posts-shortcode/wiki#wordpresscom-users)
+* [Known Plugin Conflicts](https://github.com/billerickson/display-posts-shortcode/wiki#known-plugin-conflicts)
 
 
 ***
@@ -252,3 +253,10 @@ If you need pagination in your query, you should not be using a shortcode. Use t
 
 This plugin is now available to all users of WordPress.com. There's no installation necessary, just drop the shortcode in your page's content area. Unfortunately you won't be to use any of the filters listed in Further Customization since this requires customizing your theme, which isn't allowed on WordPress.com
 
+***
+
+### Known Plugin Conflicts
+
+These are plugins known to cause issues with Display Posts Shortcode. If you are having problems and have one of these installed, I recommend you disable it:
+
+* Easy Custom Auto Excerpt
