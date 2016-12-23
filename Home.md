@@ -7,6 +7,7 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 * [Extension Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins)
 * [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
+* [Popular Posts](https://github.com/billerickson/display-posts-shortcode/wiki#popular-posts)
 * [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
 * [Customizing the Excerpt](https://github.com/billerickson/display-posts-shortcode/wiki#customizing-the-excerpt)
 * [Date Queries](https://github.com/billerickson/display-posts-shortcode/wiki#date-queries)
@@ -118,6 +119,24 @@ When `[display-posts include_content="true"]`, we disable any display posts shor
 *the_content*  
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
+
+***
+
+### Popular Posts 
+
+There are many ways to display most popular posts – you need to decide what method works best for you.
+
+If you want to use “comment count” as a proxy for popularity (the most popular posts have the most comments), you can sort by comment count like this:
+
+`[display-posts orderby="comment_count" order="DESC"]`
+
+If you want to use social sharing (like Facebook likes), first install [EA Share Count](https://github.com/jaredatch/ea-share-count) and use that for your social sharing buttons on your site, then use this shortcode:
+
+`[display-posts orderby="meta_value_num" meta_key="ea_share_count_total" order="DESC"]`
+
+If you want to use pageviews, first install [Jetpack](https://wordpress.org/plugins/jetpack/), enable the Site Stats module, then install [BE Stats](https://wordpress.org/plugins/be-stats/), and then use this shortcode:
+
+`[display-posts orderby="popular"]`
 
 ***
 
