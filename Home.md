@@ -7,6 +7,7 @@ Add the shortcode in a post or page, and use the arguments to query based on tag
 * [Available Parameters](https://github.com/billerickson/display-posts-shortcode/blob/master/README.md#parameters)
 * [Extension Plugins](https://github.com/billerickson/display-posts-shortcode/wiki#extension-plugins)
 * [Customization with Filters](https://github.com/billerickson/display-posts-shortcode/wiki#customization-with-filters)
+* [Using Template Parts](https://github.com/billerickson/display-posts-shortcode/wiki#using-template-parts)
 * [Popular Posts](https://github.com/billerickson/display-posts-shortcode/wiki#popular-posts)
 * [Image Alignment](https://github.com/billerickson/display-posts-shortcode/wiki#image-alignment)
 * [Customizing the Excerpt](https://github.com/billerickson/display-posts-shortcode/wiki#customizing-the-excerpt)
@@ -119,6 +120,17 @@ When `[display-posts include_content="true"]`, we disable any display posts shor
 *the_content*  
 
 More examples: http://www.billerickson.net/code-tag/display-posts-shortcode/
+
+***
+
+### Using Template Parts 
+
+If your theme uses template parts for post output already, you can leverage those same template parts when using this shortcode. You'll use the `display_posts_shortcode_output` filter to modify the plugin output, using the partial you prefer.
+
+There are many methods you can use for determining what partial to use. Three common approaches are:
+1. Based on the post type of the post you're displaying. [Example](https://gist.github.com/billerickson/f0ab7fc2a5b145481e5d8eed526c9857)
+2. Based on some other attribute we're querying. [Example](https://gist.github.com/billerickson/d5c3a629d5201bd444e8d0c5ac4a1650)
+3. Based on a custom attribute you define. [Example](https://gist.github.com/billerickson/a092fe2fe087c049f5a4a1483348d379)
 
 ***
 
