@@ -61,6 +61,7 @@ These are plugins that add additional capabilities to Display Posts Shortcode
 
 * [Co-Authors Plus Addon](https://github.com/billerickson/dps-coauthor-addon) - multiple authors on posts
 * [Columns Extension](https://github.com/billerickson/dps-columns-extension) - display posts in columns
+* [DPS Exclude Sticky](https://github.com/billerickson/DPS-Exclude-Sticky) - exclude sticky posts unless specifically requested
 
 If you have an extension you'd like included here, please [submit it for review](https://github.com/billerickson/display-posts-shortcode/wiki/Submit-extension-for-review).
 
