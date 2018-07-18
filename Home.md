@@ -133,6 +133,8 @@ There are many methods you can use for determining what partial to use. Three co
 2. Based on some other attribute we're querying. [Example](https://gist.github.com/billerickson/d5c3a629d5201bd444e8d0c5ac4a1650)
 3. Based on a custom attribute you define. [Example](https://gist.github.com/billerickson/a092fe2fe087c049f5a4a1483348d379)
 
+More information in this tutorial: [Template Parts with Display Posts Shortcode](https://www.billerickson.net/template-parts-with-display-posts-shortcode/)
+
 ***
 
 ### Popular Posts 
