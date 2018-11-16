@@ -63,6 +63,7 @@ These are plugins that add additional capabilities to Display Posts Shortcode
 * [Columns Extension](https://github.com/billerickson/dps-columns-extension) - display posts in columns
 * [DPS Exclude Sticky](https://github.com/billerickson/DPS-Exclude-Sticky) - exclude sticky posts unless specifically requested
 * [DPS Pinch Zoomer](https://github.com/shazahm1/Display-Posts-Shortcode-Pinch-Zoomer) - adds support pinch zooming post images on mobile devices and mouse wheel zooming on desktops
+* [Display Posts Shortcode Remote](https://github.com/shazahm1/Display-Posts-Shortcode-Remote) - display posts from a remote WordPress site utilizing the WP REST API.
 
 If you have an extension you'd like included here, please [submit it for review](https://github.com/billerickson/display-posts-shortcode/wiki/Submit-extension-for-review).
 
