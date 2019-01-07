@@ -9,7 +9,7 @@ Developers can take it even further using the [available filters](https://displa
 ## Documentation
 * [Parameters](https://displayposts.com/docs/parameters/)
 * [Filters](https://displayposts.com/docs/filters/)
-* [The Output Filter](https://displayposts.com/docs/the-output-filter/
+* [The Output Filter](https://displayposts.com/docs/the-output-filter/)
 * [Extensions](https://displayposts.com/docs/extensions/)
 
 ## Popular Tutorials
