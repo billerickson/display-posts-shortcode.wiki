@@ -16,5 +16,5 @@ Developers can take it even further using the [available filters](https://displa
 * [Using template parts](https://displayposts.com/2019/01/04/use-template-parts-to-match-your-themes-styling/)
 * [Post Grid styling](https://displayposts.com/2019/01/04/post-grid-styling/)
 * [Image Alignment](https://displayposts.com/2019/01/04/image-alignment/)
-* Taxonomy Queries
-* Date Queries
+* [Taxonomy Queries](https://displayposts.com/2019/01/07/taxonomy-queries/)
+* [Date Queries](https://displayposts.com/2019/01/07/date-queries/)
