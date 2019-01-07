@@ -1,4 +1,4 @@
-Block will have two panels:
+Display Posts block will have two panels:
 1. Query Options - for filtering the results.
 2. Layout Options - for selecting a layout and toggling layout options
 
