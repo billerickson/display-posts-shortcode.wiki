@@ -21,8 +21,8 @@ In the layout dropdown, we could have "Build your own" or "Layout Builder" or so
 
 
 ***
-{{post_title}}
-{{post_image size="medium"}}
+{{post_title}}  
+{{post_image size="medium"}}  
 {{post_date}} - {{post_excerpt}} ... {{read_more}}
 ***
 
