@@ -14,6 +14,18 @@ Display Posts block will have two panels:
 - New layouts can be added by themes and plugins. We need the ability to easily register a list of available layout options and different input types (true/false toggle, dropdown, text field, checkboxes...). 
 - Each layout loads its own CSS file, only when used on that page (wp_enqueue_style in the block). A site with 20 layouts shouldn't load the styles for all layouts on all pages.
 
+### Layout Builder
+I think some form of layout builder would be very helpful. Many support requests are asking to move elements around in the output (ex: move date before post title). 
+
+In the layout dropdown, we could have "Build your own" or "Layout Builder" or something similar. A textarea would appear, pre-populated with some basic smart tags and a link to a tutorial with all available smart tags. Ex:
+
+
+***
+{{post_title}}
+{{post_image size="medium"}}
+{{post_date}} - {{post_excerpt}} ... {{read_more}}
+***
+
 ### Mockup
 Here's a rough mockup built using ACF. One feature incorrectly modeled here is when changing layouts, the checked boxes should change to reflect that layout's default settings
 
