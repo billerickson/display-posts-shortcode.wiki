@@ -30,3 +30,8 @@ In the layout dropdown, we could have "Build your own" or "Layout Builder" or so
 Here's a rough mockup built using ACF. One feature incorrectly modeled here is when changing layouts, the checked boxes should change to reflect that layout's default settings
 
 [![mockup](https://d3vv6lp55qjaqc.cloudfront.net/items/431K373K2J3h2c1Z1S1u/Screen%20Shot%202019-01-07%20at%204.16.07%20PM.png?X-CloudApp-Visitor-Id=78955b2d79e4b4c9650076a91b4db727&v=86bf6711)](https://cl.ly/8d695737468c)
+
+
+### Similar Blocks
+- [Atomic Blocks](https://atomicblocks.com/)
+- [Post type archive mapping](https://wordpress.org/plugins/post-type-archive-mapping/)
